@@ -55,9 +55,10 @@ describe("Cell inference", () => {
 });
 
 describe("CSV output", () => {
-  test("adds a BOM for Excel and quotes risky fields", () => {
+  test("adds a BOM for Excel, quotes risky fields, and neutralises formulas", () => {
     expect(withBom("a").charCodeAt(0)).toBe(0xfeff);
     expect(toCsv([["a;b", 1, null, true]], ";")).toBe('"a;b";1;;true');
+    expect(toCsv([["=SUM(A1)", "-12.5", "@cmd"]], ",")).toBe("'=SUM(A1),-12.5,'@cmd");
   });
 });
 

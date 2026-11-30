@@ -276,7 +276,7 @@ export function ImageConverter({ from, to }: { from: keyof typeof SOURCES; to: T
 
   const downloadAll = async () => {
     const entries = await Promise.all(done.map(async (i) => ({ name: i.outName!, data: new Uint8Array(await i.blob!.arrayBuffer()) })));
-    downloadBlob(`${LABEL[from].toLowerCase()}-to-${to}.zip`, bytesToBlob(writeArchive(entries, "zip", 0), "application/zip"));
+    downloadBlob(`${source.label.toLowerCase()}-to-${to}.zip`, bytesToBlob(writeArchive(entries, "zip", 0), "application/zip"));
   };
 
   const converted = items.length > 0 && items.every((i) => i.blob || i.error);

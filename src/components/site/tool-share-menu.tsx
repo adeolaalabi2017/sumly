@@ -12,7 +12,13 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { useToast } from "@/hooks/use-toast";
+import { FLUSH_TOOL_STATE_EVENT } from "@/hooks/use-tool-state";
 import { carriesInputs, shareLinks, shareTitle, shareUrlFrom } from "@/lib/share";
+
+function currentShareUrl(): string {
+  window.dispatchEvent(new CustomEvent(FLUSH_TOOL_STATE_EVENT));
+  return shareUrlFrom(window.location.href);
+}
 
 /**
  * One Share menu for every tool page. It reads the address when it opens, so the link
@@ -27,12 +33,12 @@ export function ToolShareMenu({ toolName }: { toolName: string }) {
 
   const onOpenChange = (open: boolean) => {
     if (!open) return;
-    setUrl(shareUrlFrom(window.location.href));
+    setUrl(currentShareUrl());
     setCanNativeShare(typeof navigator.share === "function");
   };
 
   const copyLink = async () => {
-    const link = shareUrlFrom(window.location.href);
+    const link = currentShareUrl();
     try {
       await navigator.clipboard.writeText(link);
       toast({
@@ -52,7 +58,7 @@ export function ToolShareMenu({ toolName }: { toolName: string }) {
 
   const nativeShare = async () => {
     try {
-      await navigator.share({ title, text: title, url: shareUrlFrom(window.location.href) });
+      await navigator.share({ title, text: title, url: currentShareUrl() });
     } catch {
       // Dismissing the share sheet rejects with AbortError; nothing to report.
     }

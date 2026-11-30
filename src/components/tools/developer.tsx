@@ -201,7 +201,9 @@ export function RegexTester() {
               <span className="font-mono text-muted-foreground">/</span>
               <Input
                 value={flags}
-                onChange={(e) => setFlags(e.target.value.replace(/[^gimsuy]/g, ""))}
+                onChange={(e) =>
+                  setFlags(Array.from(new Set(e.target.value.replace(/[^dgimsuvy]/g, ""))).join(""))
+                }
                 className="w-20 font-mono"
                 aria-label="Regex flags"
               />

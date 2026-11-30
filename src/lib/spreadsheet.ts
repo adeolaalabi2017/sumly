@@ -91,7 +91,11 @@ export function parseCsv(text: string, delimiter: string): string[][] {
 
 function csvField(v: Cell, delimiter: string): string {
   if (v === null) return "";
-  const s = v instanceof Date ? v.toISOString() : String(v);
+  const raw = v instanceof Date ? v.toISOString() : String(v);
+  const s =
+    typeof v === "string" && /^[=+\-@\t\r]/.test(raw) && !/^[+-]?\d[\d.,]*$/.test(raw)
+      ? `'${raw}`
+      : raw;
   return s.includes('"') || s.includes(delimiter) || /[\r\n]/.test(s) || /^\s|\s$/.test(s)
     ? `"${s.replace(/"/g, '""')}"`
     : s;

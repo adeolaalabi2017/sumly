@@ -19,6 +19,9 @@ describe("Universal Export Suite", () => {
     expect(sanitizeCsvCell('Text with "quotes"')).toBe('"Text with ""quotes"""');
     expect(sanitizeCsvCell(null)).toBe('""');
     expect(sanitizeCsvCell(1234)).toBe('"1234"');
+    expect(sanitizeCsvCell("=SUM(A1:A2)")).toBe('"\'=SUM(A1:A2)"');
+    expect(sanitizeCsvCell("+cmd|' /C calc'!A0")).toBe('"\'+cmd|\' /C calc\'!A0"');
+    expect(sanitizeCsvCell("-42.5")).toBe('"-42.5"');
   });
 
   test("generates RFC 4180 compliant CSV string with CRLF line breaks", () => {

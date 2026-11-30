@@ -24,14 +24,17 @@ export function PwaRegister() {
     }
 
     // 2. Monitor online/offline state
+    let reconnectTimer: ReturnType<typeof setTimeout> | undefined;
+
     const handleOnline = () => {
       setIsOffline(false);
       setShowReconnected(true);
-      const timer = setTimeout(() => setShowReconnected(false), 3000);
-      return () => clearTimeout(timer);
+      clearTimeout(reconnectTimer);
+      reconnectTimer = setTimeout(() => setShowReconnected(false), 3000);
     };
 
     const handleOffline = () => {
+      clearTimeout(reconnectTimer);
       setIsOffline(true);
       setShowReconnected(false);
     };
@@ -44,6 +47,7 @@ export function PwaRegister() {
     window.addEventListener("offline", handleOffline);
 
     return () => {
+      clearTimeout(reconnectTimer);
       window.removeEventListener("load", registerSw);
       window.removeEventListener("online", handleOnline);
       window.removeEventListener("offline", handleOffline);

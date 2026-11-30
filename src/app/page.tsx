@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DOMAINS, TOOLS } from "@/lib/registry";
+import { jsonLd } from "@/lib/structured-data";
 import { HomeEntry } from "./home-entry";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sumly.cc";
@@ -33,7 +34,7 @@ export default function RootPage() {
         <script
           key={entity["@type"]}
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(entity) }}
+          dangerouslySetInnerHTML={{ __html: jsonLd(entity) }}
         />
       ))}
       <HomeEntry />
