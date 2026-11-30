@@ -4573,4 +4573,287 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
       },
     ],
   },
+  "compress-pdf": {
+    howItWorks: [
+      "The compressor renders each PDF page onto an off-screen canvas in your browser at your chosen DPI scale and re-encodes it as a compressed JPEG inside a new PDF.",
+      "Because everything runs locally with pdf.js and pdf-lib, your documents are never uploaded to a server.",
+    ],
+    example: "A 12 MB scanned report compressed at Balanced (0.72 quality, 90 DPI) typically drops to 2–4 MB while staying readable.",
+    faqs: [
+      { q: "Are my PDFs uploaded?", a: "No. All rendering and compression happen locally in your browser." },
+      { q: "Does it work on scanned PDFs?", a: "Yes. Scanned image-heavy PDFs see the largest file size reductions." },
+    ],
+  },
+  "rotate-pdf": {
+    howItWorks: [
+      "Rotate PDF updates the page rotation metadata on every page by 90°, 180°, or 270° clockwise using pdf-lib.",
+      "No text or images are re-encoded, so the output stays 100% lossless.",
+    ],
+    example: "A landscape-scanned 5-page contract rotated 90° clockwise exports immediately at the exact same quality.",
+    faqs: [
+      { q: "Does rotating reduce quality?", a: "No. Page rotation is lossless and preserves all vector text and images." },
+    ],
+  },
+  "watermark-pdf": {
+    howItWorks: [
+      "Stamps your custom text diagonally across the center of every page with your chosen font size and opacity.",
+    ],
+    example: "Adding 'CONFIDENTIAL' at 48 pt and 0.22 opacity marks every page clearly without obscuring the text underneath.",
+    faqs: [
+      { q: "Can I adjust transparency?", a: "Yes, set opacity anywhere from 0.05 (very subtle) to 0.90 (bold)." },
+    ],
+  },
+  "pdf-page-numbers": {
+    howItWorks: [
+      "Embeds clean Helvetica page numbers onto every page in either 'Page 1 of N' or numeric format, starting from your chosen number.",
+    ],
+    example: "Numbering a 20-page proposal at bottom-center starting at 1 adds 'Page 1 of 20' through 'Page 20 of 20'.",
+    faqs: [
+      { q: "Can I start numbering from a number other than 1?", a: "Yes, set Starting number to any positive integer." },
+    ],
+  },
+  "sign-pdf": {
+    howItWorks: [
+      "Draw your signature on the HTML5 canvas pad, choose the target page and X/Y position, and stamp it directly onto the PDF in your browser.",
+    ],
+    example: "Drawing a signature and placing it at 65% horizontal, 14% from bottom on page 1 signs a standard contract footer.",
+    faqs: [
+      { q: "Is my signature saved?", a: "No. Your signature and PDF stay in browser memory and are cleared when you leave." },
+    ],
+  },
+  "redact-pdf": {
+    howItWorks: [
+      "Renders the PDF pages, burns a solid black rectangle over your specified coordinates on the target page, and rebuilds a flattened PDF.",
+      "Flattening ensures underlying text cannot be selected or copied.",
+    ],
+    example: "Redacting 10% left, 70% from bottom, 40% width, 6% height blacks out a sensitive header line.",
+    faqs: [
+      { q: "Can the redacted text be recovered?", a: "No. The page is rasterized and flattened so the original text layer is removed." },
+    ],
+  },
+  "auto-loan-calculator": {
+    howItWorks: [
+      "Calculates your loan principal after down payment, trade-in value, and sales tax, then applies the standard monthly amortization formula.",
+    ],
+    example: "A $32,000 car with $5,000 down, 7% sales tax, and 6.5% APR over 60 months costs about $572/month.",
+    faqs: [
+      { q: "Is sales tax included in the loan?", a: "Yes, sales tax is added to the financed amount after subtracting trade-in value." },
+    ],
+  },
+  "rent-vs-buy-calculator": {
+    howItWorks: [
+      "Compares total compounded rent paid over your stay horizon against the net cost of buying (down payment, mortgage payments, 1.5%/yr tax & maintenance, minus projected home equity after 6% selling costs).",
+    ],
+    example: "Over 7 years, a $400,000 home at 6.5% vs. $2,200/month rent shows which option builds more net wealth.",
+    faqs: [
+      { q: "What selling costs are assumed?", a: "The model assumes 6% of the future home value for agent fees and closing costs." },
+    ],
+  },
+  "fire-calculator": {
+    howItWorks: [
+      "Divides your annual retirement expenses by your safe withdrawal rate (e.g. 4%) to find your FIRE number, then simulates monthly compounding until your portfolio reaches that target.",
+    ],
+    example: "At $48,000/year expenses and a 4% withdrawal rate, your FIRE number is $1,200,000.",
+    faqs: [
+      { q: "What are Lean FIRE and Fat FIRE?", a: "Lean FIRE is 75% of your target; Fat FIRE is 150% for extra lifestyle margin." },
+    ],
+  },
+  "payment-fee-calculator": {
+    howItWorks: [
+      "Uses the exact gross-up formula (Target + Fixed) / (1 - Rate) when passing fees to customers, or subtracts Rate + Fixed when absorbing fees.",
+    ],
+    example: "To keep $1,000 after Stripe's 2.9% + $0.30 fee, invoice $1,030.18.",
+    faqs: [
+      { q: "Can I use custom fee rates?", a: "Yes, select Custom fee rate to enter any percentage and fixed fee." },
+    ],
+  },
+  "receipt-generator": {
+    howItWorks: [
+      "Formats your business name, customer, payment method, line item, and tax into a clean printable HTML receipt you can save or print to PDF.",
+    ],
+    example: "A $250 consultation with 0% tax generates a ready-to-send receipt numbered REC-1042.",
+    faqs: [
+      { q: "How do I save it as a PDF?", a: "Open the downloaded HTML file in your browser and choose Print → Save as PDF." },
+    ],
+  },
+  "quote-generator": {
+    howItWorks: [
+      "Generates a clean project quote HTML document with validity window, scope, total estimate, and deposit split.",
+    ],
+    example: "A $3,500 website redesign quote with a 50% deposit shows $1,750 due on acceptance and $1,750 on completion.",
+    faqs: [
+      { q: "Can I customize the deposit percentage?", a: "Yes, set any deposit percentage from 0% to 100%." },
+    ],
+  },
+  "sleep-cycle-calculator": {
+    howItWorks: [
+      "Counts backward or forward in 90-minute REM sleep cycles from your target time, factoring in your average minutes to fall asleep.",
+    ],
+    example: "To wake up at 7:00 AM after 5 cycles (7.5 hours) with 15 minutes to fall asleep, aim for bed at 11:15 PM.",
+    faqs: [
+      { q: "How many sleep cycles do adults need?", a: "Most adults feel best with 5 to 6 full cycles (7.5 to 9 hours)." },
+    ],
+  },
+  "macro-calculator": {
+    howItWorks: [
+      "Splits your daily calorie target into grams of protein (4 kcal/g), carbohydrates (4 kcal/g), and fat (9 kcal/g) based on your chosen diet ratio.",
+    ],
+    example: "At 2,200 kcal/day on a Balanced 30/40/30 split, targets are 165 g protein, 220 g carbs, and 73 g fat.",
+    faqs: [
+      { q: "Which split is best?", a: "Balanced (30/40/30) works for general fitness; High Protein (40/35/25) suits strength training." },
+    ],
+  },
+  "water-intake-calculator": {
+    howItWorks: [
+      "Estimates baseline daily hydration at 33 ml per kg of body weight, plus 350 ml for every 30 minutes of daily exercise.",
+    ],
+    example: "A 70 kg person exercising 30 minutes/day needs about 2.7 liters (90 fl oz) of water.",
+    faqs: [
+      { q: "Does this include water from food?", a: "It estimates total fluid target; roughly 20% typically comes from food." },
+    ],
+  },
+  "ovulation-calculator": {
+    howItWorks: [
+      "Estimates ovulation by subtracting a 14-day luteal phase from your average cycle length, then highlights the 6-day fertile window.",
+    ],
+    example: "With a 28-day cycle starting November 1, estimated ovulation is November 15.",
+    faqs: [
+      { q: "Is this medical or contraceptive advice?", a: "No. Cycle lengths vary; use this for general planning only." },
+    ],
+  },
+  "webcam-test": {
+    howItWorks: [
+      "Requests camera access via the browser MediaDevices API and displays a local live preview along with your camera's reported resolution.",
+    ],
+    example: "Click Start Camera Test to verify your webcam works before a video call.",
+    faqs: [
+      { q: "Is any video recorded?", a: "No. The stream stays strictly in your browser tab." },
+    ],
+  },
+  "microphone-test": {
+    howItWorks: [
+      "Connects your microphone to a Web Audio API AnalyserNode to measure real-time volume and peak input levels.",
+    ],
+    example: "Speak normally after clicking Start Microphone Test to confirm the level bar responds.",
+    faqs: [
+      { q: "Does it record audio?", a: "No. Audio is analyzed in memory only and never saved or uploaded." },
+    ],
+  },
+  "keyboard-tester": {
+    howItWorks: [
+      "Listens for keydown and keyup events in your browser, highlighting pressed keys in real time and marking tested keys green.",
+    ],
+    example: "Press each key on your keyboard to verify switches and check for stuck keys.",
+    faqs: [
+      { q: "Does it work on laptops and external keyboards?", a: "Yes, it works with any keyboard connected to your device." },
+    ],
+  },
+  "dead-pixel-test": {
+    howItWorks: [
+      "Displays solid black, white, red, green, and blue fullscreen backgrounds so you can spot stuck or dead subpixels.",
+    ],
+    example: "Launch Fullscreen Test and click anywhere to cycle through all 5 solid colors.",
+    faqs: [
+      { q: "How do I exit fullscreen?", a: "Click the Exit button in the bottom bar at any time." },
+    ],
+  },
+  "typing-speed-test": {
+    howItWorks: [
+      "Starts a timer on your first keystroke, calculates words per minute (characters / 5 / minutes), and tracks character-by-character accuracy.",
+    ],
+    example: "Type the displayed sentence as accurately as possible to see your live WPM.",
+    faqs: [
+      { q: "How is WPM calculated?", a: "Standard WPM counts 5 characters (including spaces) as one word." },
+    ],
+  },
+  "exif-remover": {
+    howItWorks: [
+      "Draws your image onto a fresh HTML5 canvas and exports a new file, which strips all EXIF, GPS location, camera model, and timestamp metadata.",
+    ],
+    example: "Drop a smartphone JPEG to download a clean copy with zero GPS coordinates.",
+    faqs: [
+      { q: "Are my photos uploaded?", a: "No. Metadata stripping happens 100% locally in your browser." },
+    ],
+  },
+  "passport-photo-maker": {
+    howItWorks: [
+      "Scales and center-crops your portrait photo to official 300 DPI pixel dimensions for US (2×2 in), UK/EU/Schengen (35×45 mm), or Canada (50×70 mm).",
+    ],
+    example: "Select US Passport (600×600 px) and drop a portrait to download a properly sized JPEG.",
+    faqs: [
+      { q: "What background should my photo have?", a: "Use a plain white or light-colored background with even lighting." },
+    ],
+  },
+  "blur-image": {
+    howItWorks: [
+      "Applies a CSS/Canvas Gaussian blur filter at your chosen pixel radius and exports a clean PNG.",
+    ],
+    example: "Set blur radius to 14 px to quickly soften a background image or hide sensitive text.",
+    faqs: [
+      { q: "What format does it export?", a: "It exports a lossless PNG file." },
+    ],
+  },
+  "css-gradient-generator": {
+    howItWorks: [
+      "Generates copy-ready CSS linear-gradient or radial-gradient code with a live preview.",
+    ],
+    example: "A 135° linear gradient from #6366f1 to #ec4899 produces `background: linear-gradient(135deg, #6366f1, #ec4899);`.",
+    faqs: [
+      { q: "Does it support radial gradients?", a: "Yes, switch Gradient type to Radial." },
+    ],
+  },
+  "glassmorphism-generator": {
+    howItWorks: [
+      "Builds frosted-glass CSS using rgba() backgrounds, backdrop-filter: blur(), and subtle translucent borders.",
+    ],
+    example: "12 px blur with 0.22 fill opacity and 0.30 border opacity creates a modern glass card.",
+    faqs: [
+      { q: "Does it include Safari support?", a: "Yes, it includes both `backdrop-filter` and `-webkit-backdrop-filter`." },
+    ],
+  },
+  "ai-token-cost-calculator": {
+    howItWorks: [
+      "Multiplies your average input and output tokens per request by the model's per-1M-token rates and scales by daily request volume.",
+    ],
+    example: "1,000 requests/day with 2,000 input and 600 output tokens on GPT-4o mini costs about $19.80/month.",
+    faqs: [
+      { q: "Are these official prices?", a: "They reflect standard published list rates; check your provider for current pricing." },
+    ],
+  },
+  "sql-formatter": {
+    howItWorks: [
+      "Normalizes whitespace and places major SQL clauses (SELECT, FROM, JOIN, WHERE, GROUP BY, ORDER BY, LIMIT) on clean new lines.",
+    ],
+    example: "Paste a single-line query to get an indented, readable SQL statement.",
+    faqs: [
+      { q: "Is my SQL sent to a server?", a: "No. Formatting runs locally in your browser." },
+    ],
+  },
+  "yaml-json-converter": {
+    howItWorks: [
+      "Converts JSON objects/arrays to indented YAML or parses simple key-value YAML into formatted JSON.",
+    ],
+    example: "Paste a JSON config object to get clean YAML ready for Docker or CI workflows.",
+    faqs: [
+      { q: "Can I convert both directions?", a: "Yes, use the Direction selector to switch between JSON → YAML and YAML → JSON." },
+    ],
+  },
+  "cidr-subnet-calculator": {
+    howItWorks: [
+      "Applies bitwise IPv4 subnet masking to compute network address, broadcast address, subnet mask, and usable host range.",
+    ],
+    example: "192.168.1.10/24 gives network 192.168.1.0/24, mask 255.255.255.0, and 254 usable hosts.",
+    faqs: [
+      { q: "Does it support /31 and /32?", a: "Yes, /31 and /32 are handled for point-to-point and single-host routes." },
+    ],
+  },
+  "chmod-calculator": {
+    howItWorks: [
+      "Sums Read (4), Write (2), and Execute (1) bits for Owner, Group, and Public to produce the 3-digit octal code and symbolic string.",
+    ],
+    example: "Owner rwx (7), Group r-x (5), Public r-x (5) outputs `755` (`rwxr-xr-x`).",
+    faqs: [
+      { q: "What is 755 vs 644?", a: "755 is standard for directories and executables; 644 is standard for regular files." },
+    ],
+  },
 };
