@@ -10,6 +10,7 @@
     "test": "bun test",
     "cf:preview": "next build && wrangler dev",
     "cf:deploy": "next build && wrangler deploy",
+    "indexnow": "bun scripts/indexnow.ts",
     "lastmod": "bun scripts/update-lastmod.ts"
   },
   "dependencies": {
