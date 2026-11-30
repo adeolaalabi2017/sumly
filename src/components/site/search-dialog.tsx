@@ -51,24 +51,51 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
   );
 }
 
+/** Substring-based multi-term filter so "roas" doesn't fuzzy-match unrelated tools. */
+function searchFilter(value: string, search: string): number {
+  const q = search.trim().toLowerCase();
+  if (!q) return 1;
+  const hay = value.toLowerCase();
+  const terms = q.split(/\s+/);
+  if (!terms.every((term) => hay.includes(term))) return 0;
+  // Rank earlier matches (closer to the tool/domain name at the start of value) higher.
+  const firstIdx = hay.indexOf(terms[0]);
+  return Math.max(0.1, 1 - firstIdx / (hay.length + 10));
+}
+
 function SearchDialog() {
   const { open, setOpen } = useSearch();
   const router = useRouter();
+  const [query, setQuery] = React.useState("");
+  const listRef = React.useRef<HTMLDivElement>(null);
+
+  React.useEffect(() => {
+    if (listRef.current) listRef.current.scrollTop = 0;
+  }, [query, open]);
 
   const go = (path: string) => {
     setOpen(false);
+    setQuery("");
     router.push(path);
   };
 
   return (
     <CommandDialog
       open={open}
-      onOpenChange={setOpen}
+      onOpenChange={(next) => {
+        setOpen(next);
+        if (!next) setQuery("");
+      }}
+      filter={searchFilter}
       title="Search tools"
       description="Type to filter tools, domains and professions, then press Enter to open one."
     >
-      <CommandInput placeholder="Search tools, domains, professions…" />
-      <CommandList className="thin-scroll max-h-[420px]">
+      <CommandInput
+        placeholder="Search tools, domains, professions…"
+        value={query}
+        onValueChange={setQuery}
+      />
+      <CommandList ref={listRef} className="thin-scroll max-h-[420px]">
         <CommandEmpty>
           No tools match that search. Try a general term like “margin”, “loan” or “tax”.
         </CommandEmpty>

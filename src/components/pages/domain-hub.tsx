@@ -71,6 +71,7 @@ export function DomainHub({
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
+              placeholder={`Filter ${domain.shortName.toLowerCase()} tools…`}
               className="mt-1.5 h-12 bg-card text-lg"
             />
             <p aria-live="polite" className="mt-2.5">

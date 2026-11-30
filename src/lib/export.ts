@@ -8,11 +8,12 @@ export interface ExportColumn<T> {
   key: keyof T | ((row: T) => string | number);
 }
 
-/** Sanitize CSV cell */
+/** Sanitize CSV cell, neutralizing spreadsheet formula prefixes on non-numeric strings. */
 export function sanitizeCsvCell(val: unknown): string {
   if (val === null || val === undefined) return '""';
-  const str = String(val).replace(/"/g, '""');
-  return `"${str}"`;
+  const raw = String(val);
+  const safe = /^[=+\-@\t\r]/.test(raw) && !/^[+-]?\d[\d.,]*$/.test(raw) ? `'${raw}` : raw;
+  return `"${safe.replace(/"/g, '""')}"`;
 }
 
 /** Generate CSV string */
