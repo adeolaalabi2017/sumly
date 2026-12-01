@@ -229,4 +229,8 @@ export const TOOL_COMPONENTS: Record<string, ComponentType> = {
   "yaml-json-converter": dynamic(() => import("@/components/tools/developer-more").then((m) => m.YamlJsonConverter)),
   "cidr-subnet-calculator": dynamic(() => import("@/components/tools/developer-more").then((m) => m.CidrSubnetCalculator)),
   "chmod-calculator": dynamic(() => import("@/components/tools/developer-more").then((m) => m.ChmodCalculator)),
+  "bpm-tapper": dynamic(() => import("@/components/tools/media").then((m) => m.BpmTapper)),
+  "tone-generator": dynamic(() => import("@/components/tools/media").then((m) => m.ToneGenerator)),
+  "video-frame-extractor": dynamic(() => import("@/components/tools/media").then((m) => m.VideoFrameExtractor)),
+  "audio-trimmer": dynamic(() => import("@/components/tools/media").then((m) => m.AudioTrimmer)),
 };

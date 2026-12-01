@@ -878,5 +878,21 @@
   "chmod-calculator": {
     "hash": "4eced4d7f949",
     "date": "2026-12-01"
+  },
+  "bpm-tapper": {
+    "hash": "bc0d3c11c3ce",
+    "date": "2026-12-01"
+  },
+  "tone-generator": {
+    "hash": "6ce6da6bd5ea",
+    "date": "2026-12-01"
+  },
+  "video-frame-extractor": {
+    "hash": "3088e8252348",
+    "date": "2026-12-01"
+  },
+  "audio-trimmer": {
+    "hash": "d6f69191f6a2",
+    "date": "2026-12-01"
   }
 }

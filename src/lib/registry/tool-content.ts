@@ -4856,4 +4856,40 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
       { q: "What is 755 vs 644?", a: "755 is standard for directories and executables; 644 is standard for regular files." },
     ],
   },
+  "bpm-tapper": {
+    howItWorks: [
+      "Averages the time intervals between your recent taps to calculate beats per minute (BPM), and uses the Web Audio API for a low-jitter metronome.",
+    ],
+    example: "Tapping every 500 ms yields 120 BPM.",
+    faqs: [
+      { q: "Does the metronome work offline?", a: "Yes, it runs 100% locally in your browser." },
+    ],
+  },
+  "tone-generator": {
+    howItWorks: [
+      "Uses a Web Audio OscillatorNode to synthesize sine, square, triangle, or sawtooth waves at your chosen frequency.",
+    ],
+    example: "440 Hz sine wave produces the standard A4 tuning pitch.",
+    faqs: [
+      { q: "What frequency range is supported?", a: "20 Hz to 20,000 Hz." },
+    ],
+  },
+  "video-frame-extractor": {
+    howItWorks: [
+      "Loads your video into a local HTML5 video element and draws the current frame onto a full-resolution canvas for PNG export.",
+    ],
+    example: "Pause at 0:12.5 and click Capture Current Frame to save a PNG.",
+    faqs: [
+      { q: "Is my video uploaded?", a: "No, it stays strictly on your device." },
+    ],
+  },
+  "audio-trimmer": {
+    howItWorks: [
+      "Decodes your audio file with AudioContext.decodeAudioData, slices the sample range between start and end seconds, and encodes a lossless WAV.",
+    ],
+    example: "Trimming 0s to 10s exports a 10-second WAV clip.",
+    faqs: [
+      { q: "What formats can I trim?", a: "Any format your browser can decode, including MP3, WAV, M4A, and OGG." },
+    ],
+  },
 };
