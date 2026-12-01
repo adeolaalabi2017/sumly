@@ -754,5 +754,129 @@
   "gravel-mulch-calculator": {
     "hash": "3c5824fe5c0b",
     "date": "2026-11-20"
+  },
+  "compress-pdf": {
+    "hash": "baee993207c1",
+    "date": "2026-12-01"
+  },
+  "rotate-pdf": {
+    "hash": "c6d942325d90",
+    "date": "2026-12-01"
+  },
+  "watermark-pdf": {
+    "hash": "d6443a40bc39",
+    "date": "2026-12-01"
+  },
+  "pdf-page-numbers": {
+    "hash": "611f25c31904",
+    "date": "2026-12-01"
+  },
+  "sign-pdf": {
+    "hash": "5146289fd673",
+    "date": "2026-12-01"
+  },
+  "redact-pdf": {
+    "hash": "0e4c0ae584b8",
+    "date": "2026-12-01"
+  },
+  "auto-loan-calculator": {
+    "hash": "de8dd4b24746",
+    "date": "2026-12-01"
+  },
+  "rent-vs-buy-calculator": {
+    "hash": "7ebe78b8df6b",
+    "date": "2026-12-01"
+  },
+  "fire-calculator": {
+    "hash": "b2160e7d652c",
+    "date": "2026-12-01"
+  },
+  "payment-fee-calculator": {
+    "hash": "46fe8d347163",
+    "date": "2026-12-01"
+  },
+  "receipt-generator": {
+    "hash": "1355ade76222",
+    "date": "2026-12-01"
+  },
+  "quote-generator": {
+    "hash": "3d76f56b5c83",
+    "date": "2026-12-01"
+  },
+  "sleep-cycle-calculator": {
+    "hash": "ae15b4b12431",
+    "date": "2026-12-01"
+  },
+  "macro-calculator": {
+    "hash": "c650f116df6f",
+    "date": "2026-12-01"
+  },
+  "water-intake-calculator": {
+    "hash": "c16eeaef88da",
+    "date": "2026-12-01"
+  },
+  "ovulation-calculator": {
+    "hash": "53a39ba30e22",
+    "date": "2026-12-01"
+  },
+  "webcam-test": {
+    "hash": "ebeabc1ff582",
+    "date": "2026-12-01"
+  },
+  "microphone-test": {
+    "hash": "9da66f9c36fd",
+    "date": "2026-12-01"
+  },
+  "keyboard-tester": {
+    "hash": "c2276874a98e",
+    "date": "2026-12-01"
+  },
+  "dead-pixel-test": {
+    "hash": "477dd806e777",
+    "date": "2026-12-01"
+  },
+  "typing-speed-test": {
+    "hash": "1f1f694791bf",
+    "date": "2026-12-01"
+  },
+  "exif-remover": {
+    "hash": "87dc69f17041",
+    "date": "2026-12-01"
+  },
+  "passport-photo-maker": {
+    "hash": "c6b55b019701",
+    "date": "2026-12-01"
+  },
+  "blur-image": {
+    "hash": "f2547599ffa4",
+    "date": "2026-12-01"
+  },
+  "css-gradient-generator": {
+    "hash": "53f28fc4652d",
+    "date": "2026-12-01"
+  },
+  "glassmorphism-generator": {
+    "hash": "f21f5fda0dc8",
+    "date": "2026-12-01"
+  },
+  "ai-token-cost-calculator": {
+    "hash": "c60892af8af0",
+    "date": "2026-12-01"
+  },
+  "sql-formatter": {
+    "hash": "95e1a131e482",
+    "date": "2026-12-01"
+  },
+  "yaml-json-converter": {
+    "hash": "9b4fb63e7ee6",
+    "date": "2026-12-01"
+  },
+  "cidr-subnet-calculator": {
+    "hash": "e59e0813b5a0",
+    "date": "2026-12-01"
+  },
+  "chmod-calculator": {
+    "hash": "4eced4d7f949",
+    "date": "2026-12-01"
   }
 }
