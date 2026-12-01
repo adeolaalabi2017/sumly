@@ -4919,4 +4919,40 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
       { q: "What discount is typical for bundles?", a: "10% to 20% usually drives higher conversion without eroding margin." },
     ],
   },
+  "nda-generator": {
+    howItWorks: [
+      "Populates a standard mutual or one-way Non-Disclosure Agreement with your party names, term length, and governing law.",
+    ],
+    example: "A 2-year mutual NDA between Acme Corp and Jane Doe exports as a ready-to-review TXT file.",
+    faqs: [
+      { q: "Is this legal advice?", a: "No. It is a starting template; have a lawyer review for high-stakes deals." },
+    ],
+  },
+  "privacy-policy-generator": {
+    howItWorks: [
+      "Builds a straightforward privacy policy covering your site name, URL, analytics usage, and contact email.",
+    ],
+    example: "Entering your domain and contact email generates a ready-to-paste privacy policy.",
+    faqs: [
+      { q: "Does it cover AdSense?", a: "Yes, it includes a standard third-party advertising cookies clause." },
+    ],
+  },
+  "overtime-calculator": {
+    howItWorks: [
+      "Multiplies regular hours by your base rate and overtime hours by 1.5× or 2×, then sums total gross pay.",
+    ],
+    example: "40 regular hours + 6 overtime hours at $28/hr (1.5×) equals $1,372 gross pay.",
+    faqs: [
+      { q: "What is effective hourly rate?", a: "Total gross pay divided by total hours worked." },
+    ],
+  },
+  "pto-accrual-calculator": {
+    howItWorks: [
+      "Converts annual PTO days into hours and divides by pay periods per year to show accrual per paycheck.",
+    ],
+    example: "15 days/year (120 hours) on a semi-monthly schedule accrues 5 hours per pay period.",
+    faqs: [
+      { q: "Can I change hours per workday?", a: "Yes, adjust Hours per workday for part-time or 10-hour shifts." },
+    ],
+  },
 };

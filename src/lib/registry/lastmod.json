@@ -906,5 +906,21 @@
   "bundle-pricing-calculator": {
     "hash": "fb58a17923d0",
     "date": "2026-12-01"
+  },
+  "nda-generator": {
+    "hash": "075beeca8ff4",
+    "date": "2026-12-01"
+  },
+  "privacy-policy-generator": {
+    "hash": "eec2a5ea4cc0",
+    "date": "2026-12-01"
+  },
+  "overtime-calculator": {
+    "hash": "cf924ae3d5a3",
+    "date": "2026-12-01"
+  },
+  "pto-accrual-calculator": {
+    "hash": "9dc1082f9cfa",
+    "date": "2026-12-01"
   }
 }

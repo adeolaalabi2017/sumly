@@ -236,4 +236,8 @@ export const TOOL_COMPONENTS: Record<string, ComponentType> = {
   "marketplace-fee-calculator": dynamic(() => import("@/components/tools/ecommerce").then((m) => m.MarketplaceFeeCalculator)),
   "landed-cost-calculator": dynamic(() => import("@/components/tools/ecommerce").then((m) => m.LandedCostCalculator)),
   "bundle-pricing-calculator": dynamic(() => import("@/components/tools/ecommerce").then((m) => m.BundlePricingCalculator)),
+  "nda-generator": dynamic(() => import("@/components/tools/legal-hr").then((m) => m.NdaGenerator)),
+  "privacy-policy-generator": dynamic(() => import("@/components/tools/legal-hr").then((m) => m.PrivacyPolicyGenerator)),
+  "overtime-calculator": dynamic(() => import("@/components/tools/legal-hr").then((m) => m.OvertimeCalculator)),
+  "pto-accrual-calculator": dynamic(() => import("@/components/tools/legal-hr").then((m) => m.PtoAccrualCalculator)),
 };
