@@ -233,4 +233,7 @@ export const TOOL_COMPONENTS: Record<string, ComponentType> = {
   "tone-generator": dynamic(() => import("@/components/tools/media").then((m) => m.ToneGenerator)),
   "video-frame-extractor": dynamic(() => import("@/components/tools/media").then((m) => m.VideoFrameExtractor)),
   "audio-trimmer": dynamic(() => import("@/components/tools/media").then((m) => m.AudioTrimmer)),
+  "marketplace-fee-calculator": dynamic(() => import("@/components/tools/ecommerce").then((m) => m.MarketplaceFeeCalculator)),
+  "landed-cost-calculator": dynamic(() => import("@/components/tools/ecommerce").then((m) => m.LandedCostCalculator)),
+  "bundle-pricing-calculator": dynamic(() => import("@/components/tools/ecommerce").then((m) => m.BundlePricingCalculator)),
 };

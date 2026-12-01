@@ -4892,4 +4892,31 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
       { q: "What formats can I trim?", a: "Any format your browser can decode, including MP3, WAV, M4A, and OGG." },
     ],
   },
+  "marketplace-fee-calculator": {
+    howItWorks: [
+      "Subtracts marketplace percentage + fixed transaction fees, COGS, shipping, and ad spend from your selling price to show true net profit.",
+    ],
+    example: "A $49.99 Shopify order with $16 COGS, $5 shipping, and $8 ad spend nets $19.24 (38.5% margin).",
+    faqs: [
+      { q: "Which platforms are included?", a: "Shopify Payments, Amazon Referral, Etsy, and eBay." },
+    ],
+  },
+  "landed-cost-calculator": {
+    howItWorks: [
+      "Sums product cost, freight, customs duty, insurance, and handling fees, then divides by total units.",
+    ],
+    example: "500 units at $8.50 plus $650 freight, 7.5% duty, $85 insurance, and $120 fees equals $10.85/unit.",
+    faqs: [
+      { q: "Why does landed cost matter?", a: "Using supplier price alone overstates profit margins by ignoring freight and tariffs." },
+    ],
+  },
+  "bundle-pricing-calculator": {
+    howItWorks: [
+      "Applies your bundle discount to the combined retail price and subtracts combined COGS and shipping.",
+    ],
+    example: "A $120 retail bundle at 15% off sells for $102 and leaves $54 gross profit.",
+    faqs: [
+      { q: "What discount is typical for bundles?", a: "10% to 20% usually drives higher conversion without eroding margin." },
+    ],
+  },
 };
