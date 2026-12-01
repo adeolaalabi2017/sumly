@@ -922,5 +922,17 @@
   "pto-accrual-calculator": {
     "hash": "9dc1082f9cfa",
     "date": "2026-12-01"
+  },
+  "jet-lag-planner": {
+    "hash": "b34bfeefa328",
+    "date": "2026-12-01"
+  },
+  "group-expense-splitter": {
+    "hash": "ec21c1007637",
+    "date": "2026-12-01"
+  },
+  "shoe-size-converter": {
+    "hash": "e842936a4969",
+    "date": "2026-12-01"
   }
 }

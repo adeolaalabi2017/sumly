@@ -240,4 +240,7 @@ export const TOOL_COMPONENTS: Record<string, ComponentType> = {
   "privacy-policy-generator": dynamic(() => import("@/components/tools/legal-hr").then((m) => m.PrivacyPolicyGenerator)),
   "overtime-calculator": dynamic(() => import("@/components/tools/legal-hr").then((m) => m.OvertimeCalculator)),
   "pto-accrual-calculator": dynamic(() => import("@/components/tools/legal-hr").then((m) => m.PtoAccrualCalculator)),
+  "jet-lag-planner": dynamic(() => import("@/components/tools/travel").then((m) => m.JetLagPlanner)),
+  "group-expense-splitter": dynamic(() => import("@/components/tools/travel").then((m) => m.GroupExpenseSplitter)),
+  "shoe-size-converter": dynamic(() => import("@/components/tools/travel").then((m) => m.ShoeSizeConverter)),
 };

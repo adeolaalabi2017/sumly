@@ -4955,4 +4955,31 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
       { q: "Can I change hours per workday?", a: "Yes, adjust Hours per workday for part-time or 10-hour shifts." },
     ],
   },
+  "jet-lag-planner": {
+    howItWorks: [
+      "Uses the standard circadian adjustment rule of ~1 day per time zone eastbound and ~0.67 days per time zone westbound.",
+    ],
+    example: "Crossing 6 time zones eastbound takes roughly 6 days to fully adjust.",
+    faqs: [
+      { q: "Why is eastbound harder?", a: "Advancing your body clock earlier is harder than delaying it later." },
+    ],
+  },
+  "group-expense-splitter": {
+    howItWorks: [
+      "Sums everyone's payments, divides by the number of people, and shows each person's net balance.",
+    ],
+    example: "If Alice pays $120, Bob $60, and Cara $30, the equal share is $70 — Alice gets back $50.",
+    faqs: [
+      { q: "Can I add people who paid $0?", a: "Yes, enter `Name: 0` on its own line." },
+    ],
+  },
+  "shoe-size-converter": {
+    howItWorks: [
+      "Converts your input size to EU sizing as a pivot, then computes US Men's, US Women's, UK, and centimeter equivalents.",
+    ],
+    example: "US Men's 10 converts to EU 43, UK 9.5, US Women's 11.5, and ~27.3 cm.",
+    faqs: [
+      { q: "Do brands vary?", a: "Yes, athletic and dress shoes can vary by half a size; check centimeter length when unsure." },
+    ],
+  },
 };
