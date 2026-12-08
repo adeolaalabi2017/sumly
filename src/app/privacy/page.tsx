@@ -47,8 +47,16 @@ export default function PrivacyPage() {
       <h2>Advertising</h2>
       <p>
         The free tools may be supported by advertising. If ads are enabled, an advertising provider such as
-        Google AdSense may use cookies or similar technologies to show and measure ads. Where the law requires
-        it, we will ask for your consent first, and this page will name the provider and link to its policy.
+        Google AdSense may use cookies or similar technologies to serve personalised ads on this site. You can
+        turn personalised ads off through{" "}
+        <a className="underline" href="https://adssettings.google.com" rel="noopener noreferrer">
+          Google Ads Settings
+        </a>
+        , and read how ad cookies work at{" "}
+        <a className="underline" href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">
+          google.com/policies/technologies/ads
+        </a>
+        . Where the law requires it, we will ask for your consent first.
       </p>
 
       <h2>Server logs</h2>

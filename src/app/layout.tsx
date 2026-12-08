@@ -8,6 +8,7 @@ import { Header } from "@/components/site/header";
 import { Footer } from "@/components/site/footer";
 import { PwaRegister } from "@/components/site/pwa-register";
 import { Analytics } from "@/components/site/analytics";
+import { AdsenseScript } from "@/components/site/adsense-script";
 import { CurrencyProvider } from "@/components/site/currency";
 import { DOMAINS, TOOLS } from "@/lib/registry";
 import { siteDescription, siteTitle } from "@/lib/site-meta";
@@ -113,6 +114,7 @@ export default function RootLayout({
           <Toaster />
           <PwaRegister />
           <Analytics />
+          <AdsenseScript />
         </ThemeProvider>
       </body>
     </html>

@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 
 export interface AdSlotProps {
-  slot: "below-tool" | "beside-faq" | "inline";
+  slot: "below-tool" | "beside-faq" | "below-grid" | "inline";
   className?: string;
 }
 
@@ -20,6 +20,7 @@ export function AdSlot({ slot, className }: AdSlotProps) {
   const size = cn(
     slot === "below-tool" && "min-h-[120px] sm:min-h-[140px]",
     slot === "beside-faq" && "min-h-[260px]",
+    slot === "below-grid" && "min-h-[120px] sm:min-h-[140px]",
     slot === "inline" && "min-h-[90px]"
   );
 

@@ -4,9 +4,11 @@
 # JSON-LD blocks can't carry a per-request nonce; that is why script-src keeps 'unsafe-inline'.
 # img-src allows https: because the social share preview loads whatever image URL the visitor
 # types in. connect-src allows open.er-api.com (currency rates) and Cloudflare Web Analytics.
-# When AdSense goes live its domains need adding to script-src, img-src, connect-src and frame-src.
+# The AdSense domains (script loader, beacon, ad frames) are pre-allowed here so that setting
+# NEXT_PUBLIC_ADSENSE_CLIENT is enough to go live; no AdSense script loads until that env var is
+# set at build time, so the wider list changes nothing until then.
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' blob: data: https://open.er-api.com https://cloudflareinsights.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://adservice.google.com https://googleads.g.doubleclick.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' blob: data: https://open.er-api.com https://cloudflareinsights.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com; frame-ancestors 'none'; upgrade-insecure-requests
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin

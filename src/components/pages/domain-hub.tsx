@@ -15,6 +15,7 @@ import { Label } from "@/components/ui/label";
 import type { Domain, Tool } from "@/lib/registry/types";
 import { LIVE_DOMAINS, PLANNED_TOOLS, categoriesByDomain, domainBySlug, toolsByDomain } from "@/lib/registry";
 import { ToolCard } from "@/components/site/tool-card";
+import { AdSlot } from "@/components/site/ad-slot";
 
 const matches = (t: Tool, q: string) =>
   !q || [t.name, t.tagline, t.category, ...t.tags].join(" ").toLowerCase().includes(q);
@@ -116,6 +117,9 @@ export function DomainHub({
           {tools.length === 0 && (
             <p className="mt-10 text-xl">Nothing in {domain.shortName} matches that. Try a broader word, or press ⌘K to search every tool.</p>
           )}
+
+          {/* Below the whole tool grid, never between tool cards or above them. */}
+          <AdSlot slot="below-grid" />
         </>
       ) : (
         <>
