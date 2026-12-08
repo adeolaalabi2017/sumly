@@ -68,24 +68,24 @@
     "date": "2026-11-20"
   },
   "cpc-calculator": {
-    "hash": "3a85908583dc",
-    "date": "2026-11-20"
+    "hash": "9ae7919a9941",
+    "date": "2026-12-08"
   },
   "cpm-calculator": {
-    "hash": "8a8c4dbb20a1",
-    "date": "2026-11-20"
+    "hash": "b27c5a96bc5d",
+    "date": "2026-12-08"
   },
   "ctr-calculator": {
-    "hash": "e4c93fe0095d",
-    "date": "2026-11-20"
+    "hash": "8c2cfb3ab997",
+    "date": "2026-12-08"
   },
   "roas-calculator": {
-    "hash": "f4f337daa4a5",
-    "date": "2026-11-20"
+    "hash": "de84398a772f",
+    "date": "2026-12-08"
   },
   "ad-budget-calculator": {
-    "hash": "086a67cc9fac",
-    "date": "2026-11-20"
+    "hash": "a5e1048059c3",
+    "date": "2026-12-08"
   },
   "impression-estimator": {
     "hash": "bec5be21693b",
@@ -560,8 +560,8 @@
     "date": "2026-11-20"
   },
   "ratio-calculator": {
-    "hash": "37d2112aef57",
-    "date": "2026-11-30"
+    "hash": "f634471f421f",
+    "date": "2026-12-08"
   },
   "rounding-calculator": {
     "hash": "d0af56851eea",

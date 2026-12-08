@@ -1424,12 +1424,12 @@ export const TOOLS: Tool[] = [
   {
     slug: "ratio-calculator",
     name: "Ratio Calculator",
-    metaTitle: "Ratio Calculator — Simplify, Scale & Solve A:B=C:D",
+    metaTitle: "Ratio Calculator — Free, Shows the Steps",
     domain: "math",
     category: "Arithmetic",
     tagline: "Solve a proportion for the missing value, or simplify a ratio.",
     description:
-      "Simplify any ratio, scale recipes or aspect ratios, and solve A : B = C : D for the missing value with step-by-step working. Free, instant, no sign-up.",
+      "Simplify any ratio or solve A : B = C : D for the missing value — works for recipes, screen and aspect ratios, map scales and gear ratios. Shows the steps. Free, instant, no sign-up.",
     tags: ["ratio calculator", "proportion", "simplify ratio", "scale", "math"],
   },
   {

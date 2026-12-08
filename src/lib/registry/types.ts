@@ -67,6 +67,11 @@ export interface ToolContent {
   /** Optional step-by-step working of the same example, one row per calculation */
   steps?: WorkedStep[];
   faqs: Faq[];
+  /** Optional descriptive cross-links to related tools, shown under the related grid */
+  relatedLinks?: {
+    text: string;
+    href: string;
+  }[];
 }
 
 export interface PlannedTool {

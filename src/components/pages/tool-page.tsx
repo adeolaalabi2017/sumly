@@ -190,6 +190,19 @@ export function ToolPage({
             <ToolCard key={t.slug} tool={t} compact />
           ))}
         </div>
+        {content.relatedLinks && content.relatedLinks.length > 0 && (
+          <p className="mt-4 text-muted-foreground">
+            {content.relatedLinks.map((l, i) => (
+              <React.Fragment key={l.href}>
+                {i > 0 && " · "}
+                <Link href={l.href} className="underline underline-offset-2 hover:text-foreground">
+                  {l.text}
+                </Link>
+              </React.Fragment>
+            ))}
+            .
+          </p>
+        )}
       </section>
 
       <ul aria-label="Tags" className="mt-10 flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted-foreground">

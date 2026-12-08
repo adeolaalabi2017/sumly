@@ -609,6 +609,13 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
         a: "CPC when you pay for engagement intent; CPM when reach is the goal or the platform's click prediction is strong. Test both where the platform allows.",
       },
     ],
+    relatedLinks: [
+      { text: "CPM calculator for impression pricing", href: "/advertising/cpm-calculator" },
+      { text: "CTR calculator for click-through rate", href: "/advertising/ctr-calculator" },
+      { text: "ad budget calculator to plan the spend", href: "/advertising/ad-budget-calculator" },
+      { text: "ROAS calculator for return on ad spend", href: "/advertising/roas-calculator" },
+      { text: "marketing ROI calculator for the profit view", href: "/marketing/marketing-roi-calculator" },
+    ],
   },
   "cpm-calculator": {
     howItWorks: [
@@ -632,6 +639,13 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
         a: "They are two views of the same spend: CPC ≈ CPM ÷ (CTR × 1,000). Halve your CTR at the same CPM and your effective CPC doubles.",
       },
     ],
+    relatedLinks: [
+      { text: "CPC calculator for cost per click", href: "/advertising/cpc-calculator" },
+      { text: "CTR calculator to pair reach with response", href: "/advertising/ctr-calculator" },
+      { text: "impression estimator for reach at a frequency", href: "/advertising/impression-estimator" },
+      { text: "ad budget calculator to forecast the spend", href: "/advertising/ad-budget-calculator" },
+      { text: "campaign performance calculator for whole-funnel metrics", href: "/marketing/campaign-performance-calculator" },
+    ],
   },
   "ctr-calculator": {
     howItWorks: [
@@ -654,6 +668,12 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
         q: "How do I raise CTR without clickbait?",
         a: "Tighter audience-message match: speak to one segment per ad, lead with the specific benefit, and match the landing page promise exactly.",
       },
+    ],
+    relatedLinks: [
+      { text: "CPC calculator for cost per click", href: "/advertising/cpc-calculator" },
+      { text: "CPM calculator for impression costs", href: "/advertising/cpm-calculator" },
+      { text: "ROAS calculator for what a click is worth", href: "/advertising/roas-calculator" },
+      { text: "campaign performance calculator for full-funnel metrics", href: "/marketing/campaign-performance-calculator" },
     ],
   },
   "roas-calculator": {
@@ -706,6 +726,12 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
         a: "Yes. ROAS on gross revenue overstates efficiency when returns are high. Enter revenue after refunds and discounts so the break-even line means something.",
       },
     ],
+    relatedLinks: [
+      { text: "marketing ROI calculator for the profit view", href: "/marketing/marketing-roi-calculator" },
+      { text: "campaign performance calculator for whole-campaign metrics", href: "/marketing/campaign-performance-calculator" },
+      { text: "CPC calculator for traffic costs", href: "/advertising/cpc-calculator" },
+      { text: "CTR calculator for click-through rate", href: "/advertising/ctr-calculator" },
+    ],
   },
   "ad-budget-calculator": {
     howItWorks: [
@@ -728,6 +754,12 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
         q: "What ROAS should I demand from a forecast?",
         a: "Whatever clears your break-even ROAS (1 ÷ gross margin) with headroom. At a 50% margin that means 2x minimum; anything below the line loses money at any budget size.",
       },
+    ],
+    relatedLinks: [
+      { text: "CPC calculator to check the click price", href: "/advertising/cpc-calculator" },
+      { text: "CPM calculator for awareness campaigns", href: "/advertising/cpm-calculator" },
+      { text: "ROAS calculator to set the target return", href: "/advertising/roas-calculator" },
+      { text: "marketing ROI calculator for profit after spend", href: "/marketing/marketing-roi-calculator" },
     ],
   },
   "impression-estimator": {
