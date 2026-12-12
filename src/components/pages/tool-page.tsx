@@ -27,6 +27,7 @@ import { domainBySlug, relatedTools, toolBySlug } from "@/lib/registry";
 import { TOOL_COMPONENTS } from "@/lib/registry/tool-components";
 import { ToolCard } from "@/components/site/tool-card";
 import { AdSlot } from "@/components/site/ad-slot";
+import { recordToolUsage } from "@/lib/tool-history";
 
 /**
  * The tool shell every tool shares: breadcrumb, title and one toolbar, then
@@ -49,6 +50,11 @@ export function ToolPage({
   const [toolbar, setToolbar] = React.useState<HTMLDivElement | null>(null);
   // Re-renders the tool with the new symbol when the display currency changes.
   useCurrency();
+  React.useEffect(() => {
+    if (tool?.slug) {
+      recordToolUsage(tool.slug);
+    }
+  }, [tool?.slug]);
   if (!tool) return null;
   const domain = domainBySlug(tool.domain);
   const related = relatedTools(tool, 6);

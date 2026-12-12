@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useLayoutEffect, useCallback, useRef } from "react";
+import { recordRecentCalculation } from "@/lib/tool-history";
 
 // Parse share-link query params over the defaults; null when the URL carries none
 function readUrlState<T extends Record<string, string | number | boolean>>(defaults: T): T | null {
@@ -94,6 +95,9 @@ export function useToolState<T extends Record<string, string | number | boolean>
     clearTimeout(timerRef.current);
     const newUrl = buildUrlFromState(stateRef.current, defaultsRef.current);
     window.history.replaceState(null, "", newUrl);
+    if (newUrl.includes("?")) {
+      recordRecentCalculation(newUrl);
+    }
   }, []);
 
   // Debounced URL state update

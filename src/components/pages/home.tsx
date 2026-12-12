@@ -4,7 +4,50 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { DOMAINS, PROFESSIONS, TOOLS, toolBySlug, toolsByDomain } from "@/lib/registry";
 import { useSearch } from "@/components/site/search-dialog";
-import { PinnedToolsBar } from "@/components/site/bookmarks";
+import { RecentCalculationsSection, YourToolsStrip } from "@/components/site/your-tools";
+
+const COMMON_TASKS = [
+  {
+    href: "/finance/loan-mortgage-calculator",
+    label: "Compare loan payments",
+    detail: "Monthly cost, total interest & extra payments",
+  },
+  {
+    href: "/advertising/roas-calculator",
+    label: "Estimate ad ROAS",
+    detail: "Return on ad spend & break-even target",
+  },
+  {
+    href: "/finance/cash-runway-calculator",
+    label: "Calculate cash runway",
+    detail: "Months left at current burn rate",
+  },
+  {
+    href: "/business/profit-margin-calculator",
+    label: "Check profit margin",
+    detail: "Gross margin, markup & net profit",
+  },
+  {
+    href: "/finance/vat-calculator",
+    label: "Calculate VAT / sales tax",
+    detail: "Add or strip tax from any price",
+  },
+  {
+    href: "/finance/compound-interest-calculator",
+    label: "Project compound interest",
+    detail: "Savings growth with monthly deposits",
+  },
+  {
+    href: "/developer/json-formatter",
+    label: "Format & validate JSON",
+    detail: "Pretty-print, minify & spot syntax errors",
+  },
+  {
+    href: "/files/merge-pdf",
+    label: "Merge PDF files",
+    detail: "Combine documents locally in your browser",
+  },
+];
 
 /** One tool of each kind, so the first screen shows the site isn't only calculators. */
 const SAMPLES = [
@@ -62,7 +105,9 @@ export function HomePage() {
         </div>
       </section>
 
-      <PinnedToolsBar />
+      <YourToolsStrip />
+
+      <RecentCalculationsSection />
 
       <section aria-labelledby="whatever-you-bring">
         <h2 id="whatever-you-bring" className="text-display-md">
@@ -82,6 +127,24 @@ export function HomePage() {
                 <span className="text-muted-foreground">Out</span>
                 <span className="font-mono text-sm font-medium [overflow-wrap:anywhere]">{s.output}</span>
               </span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section id="common-tasks" className="scroll-mt-20 pt-16" aria-labelledby="common-tasks-title">
+        <h2 id="common-tasks-title" className="text-display-md">
+          Common tasks
+        </h2>
+        <div className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          {COMMON_TASKS.map((task) => (
+            <Link
+              key={task.href}
+              href={task.href}
+              className="flex flex-col justify-between gap-1.5 rounded-xl border-[1.5px] border-input bg-card p-4 transition-colors hover:bg-accent"
+            >
+              <span className="text-base font-semibold leading-snug">{task.label}</span>
+              <span className="text-sm text-muted-foreground">{task.detail}</span>
             </Link>
           ))}
         </div>
