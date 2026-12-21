@@ -1,4 +1,3 @@
-import Script from "next/script";
 
 const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
 
@@ -17,12 +16,14 @@ export function AdsenseScript() {
   // into a script URL.
   if (!ADSENSE_CLIENT || !/^ca-pub-\d{10,}$/.test(ADSENSE_CLIENT)) return null;
 
+  // Plain tag (not next/script) so the exact AdSense snippet Google's
+  // site-checker looks for is present in the prerendered HTML, not only
+  // after hydration.
   return (
-    <Script
-      id="adsense-loader"
-      strategy="afterInteractive"
-      crossOrigin="anonymous"
+    <script
+      async
       src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+      crossOrigin="anonymous"
     />
   );
 }
