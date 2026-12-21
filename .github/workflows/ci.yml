@@ -26,6 +26,7 @@ jobs:
         env:
           NEXT_PUBLIC_SITE_URL: https://sumly.cc
           NEXT_PUBLIC_CF_BEACON_TOKEN: ${{ vars.CF_BEACON_TOKEN }}
+          NEXT_PUBLIC_ADSENSE_CLIENT: ca-pub-8735412732348180
 
   deploy:
     needs: check
@@ -52,3 +53,4 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           NEXT_PUBLIC_SITE_URL: https://sumly.cc
           NEXT_PUBLIC_CF_BEACON_TOKEN: ${{ vars.CF_BEACON_TOKEN }}
+          NEXT_PUBLIC_ADSENSE_CLIENT: ca-pub-8735412732348180

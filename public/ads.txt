@@ -1,7 +1,3 @@
 # ads.txt — sumly.cc
-# Nothing is published yet: every line below is a comment, so ad crawlers find
-# no (and therefore no invalid) authorization records. Replace pub-XXXXXXXXXXXXXXXX
-# with your real publisher ID and uncomment the line once the AdSense account is
-# approved for sumly.cc.
-#
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Publisher account approved; see https://support.google.com/adsense/answer/1217160
+google.com, pub-8735412732348180, DIRECT, f08c47fec0942fa0
