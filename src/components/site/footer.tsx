@@ -96,6 +96,14 @@ export function Footer() {
             >
               Contact
             </a>
+            <a
+              href="https://paystack.shop/pay/j94nstc12k"
+              target="_blank"
+              rel="noopener"
+              className="inline-flex min-h-10 items-center hover:text-foreground hover:underline"
+            >
+              Support
+            </a>
           </div>
         </div>
       </div>
