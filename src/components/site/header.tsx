@@ -142,7 +142,7 @@ export function Header() {
             <CurrencySelect />
           </div>
           <a
-            href="https://paystack.shop/pay/j94nstc12k"
+            href="https://paystack.shop/pay/8-z0vjq77a"
             target="_blank"
             rel="noopener"
             className="hidden h-9 items-center gap-1.5 rounded-md border-[1.5px] border-input bg-transparent px-3 text-sm font-medium text-foreground transition-colors hover:bg-accent md:inline-flex"
@@ -174,7 +174,7 @@ export function Header() {
                   Home
                 </Link>
                 <a
-                  href="https://paystack.shop/pay/j94nstc12k"
+                  href="https://paystack.shop/pay/8-z0vjq77a"
                   target="_blank"
                   rel="noopener"
                   onClick={() => setMobileOpen(false)}
