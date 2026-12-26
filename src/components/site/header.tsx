@@ -10,7 +10,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
-import { ArrowRight, ChevronDown, Menu, Search } from "lucide-react";
+import { ArrowRight, ChevronDown, Coffee, Menu, Search } from "lucide-react";
 import { DOMAINS, PROFESSIONS, TOOLS, toolsByDomain } from "@/lib/registry";
 import { useSearch } from "./search-dialog";
 import { ThemeToggle } from "./theme-toggle";
@@ -141,6 +141,15 @@ export function Header() {
           <div className="hidden md:block">
             <CurrencySelect />
           </div>
+          <a
+            href="https://paystack.shop/pay/j94nstc12k"
+            target="_blank"
+            rel="noopener"
+            className="hidden h-9 items-center gap-1.5 rounded-md border-[1.5px] border-input bg-transparent px-3 text-sm font-medium text-foreground transition-colors hover:bg-accent md:inline-flex"
+          >
+            <Coffee className="h-4 w-4" aria-hidden />
+            <span>Support</span>
+          </a>
           <ThemeToggle />
 
           {/* Mobile menu */}
@@ -164,6 +173,16 @@ export function Header() {
                 >
                   Home
                 </Link>
+                <a
+                  href="https://paystack.shop/pay/j94nstc12k"
+                  target="_blank"
+                  rel="noopener"
+                  onClick={() => setMobileOpen(false)}
+                  className="flex min-h-11 items-center gap-2 rounded-md border-[1.5px] border-input px-3 py-2 text-sm font-medium hover:bg-accent"
+                >
+                  <Coffee className="h-4 w-4" aria-hidden />
+                  <span>Support</span>
+                </a>
                 <p className="mt-4 px-3 text-sm font-semibold text-muted-foreground">
                   Domains
                 </p>
