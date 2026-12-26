@@ -90,6 +90,12 @@ export function Footer() {
             <Link href="/terms" className="inline-flex min-h-10 items-center hover:text-foreground hover:underline">
               Terms
             </Link>
+            <a
+              href="mailto:contact@sumly.cc"
+              className="inline-flex min-h-10 items-center hover:text-foreground hover:underline"
+            >
+              Contact
+            </a>
           </div>
         </div>
       </div>
