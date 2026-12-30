@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <LegalPage title="About Sumly" updated={formatLongDate(LEGAL_UPDATED.privacy)}>
+    <LegalPage title="About Sumly" updated={formatLongDate(LEGAL_UPDATED.about)}>
       <p>
         Sumly is a collection of free, fast, privacy-first calculators, converters, and browser
         utilities built for everyday work across finance, marketing, design, development, health,

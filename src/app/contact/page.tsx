@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
 };
 
-const contact = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@sumly.cc";
+const contact = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@sumly.cc";
 
 export default function ContactPage() {
   return (
-    <LegalPage title="Contact" updated={formatLongDate(LEGAL_UPDATED.privacy)}>
+    <LegalPage title="Contact" updated={formatLongDate(LEGAL_UPDATED.contact)}>
       <p>
         Have a question, found a bug, or want to suggest a new calculator or utility? Reach out
         anytime.

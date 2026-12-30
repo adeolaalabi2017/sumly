@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 1.0,
     },
-    ...(["privacy", "terms"] as const).map((path) => ({
+    ...(["about", "contact", "privacy", "terms"] as const).map((path) => ({
       url: `${baseUrl}/${path}`,
       lastModified: new Date(`${LEGAL_UPDATED[path]}T00:00:00Z`),
       changeFrequency: "yearly" as const,
