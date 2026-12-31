@@ -190,19 +190,19 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
       "State tax is applied as a simple flat rate on gross income to keep the estimate conservative and easy to reason about.",
     ],
     example:
-      "A single filer earning $85,000 with the $15,000 standard deduction has $70,000 taxable. That lands in the 22% marginal bracket but pays roughly $10,300 federal — an effective rate near 12.1%. Add 5% state tax and take-home is about $70,400, or $5,870 a month.",
+      "A single filer earning $85,000 with the $16,600 standard deduction (2027, IRS Rev. Proc. 2026-35) has $68,400 taxable. That lands in the 22% marginal bracket and pays $9,589.50 federal — an effective rate near 11.3%. Add 5% state tax ($4,250) and take-home is about $71,161, or $5,930 a month.",
     faqs: [
       {
         q: "Is this my exact tax bill?",
-        a: "No. It is an illustrative estimate using 2025 U.S. federal brackets and standard deductions — it ignores credits, dependants, capital gains and payroll taxes. Use it for planning, not filing.",
+        a: "No. It is an illustrative estimate using 2027 U.S. federal brackets and standard deductions (IRS Rev. Proc. 2026-35) — it ignores credits, dependants, capital gains and payroll taxes. Use it for planning, not filing.",
       },
       {
         q: "Why is my effective rate lower than my bracket?",
         a: "Only the dollars inside a bracket pay that bracket's rate. A 22% marginal rate applies just to the slice of income above the previous threshold, which pulls the average far below 22%.",
       },
       {
-        q: "What are the 2025 standard deductions?",
-        a: "The calculator defaults to $15,000 for single filers and $30,000 for married filing jointly. If you itemize, enter your itemized total instead.",
+        q: "What are the 2027 standard deductions?",
+        a: "Under IRS Rev. Proc. 2026-35, the standard deduction is $16,600 for single filers and $33,200 for married filing jointly (head of household is $24,925). If you itemize, enter your itemized total instead.",
       },
       {
         q: "Does it handle self-employment tax?",
@@ -2312,10 +2312,10 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
     howItWorks: [
       "Authors parse one per line in either order — 'Ada Lovelace' or 'Lovelace, Ada'. APA renders initials ('Lovelace, A.'), MLA keeps full names, and three or more authors collapse to et al. in MLA.",
       "Source type drives the template: journals carry volume, issue and pages; books carry the publisher; websites carry URL and, for MLA, an access date — each with its own punctuation skeleton.",
-      "The in-text form is generated to match: APA parenthesizes author and year ('(Lovelace & Turing, 2025)'), MLA cites with page numbers ('(Lovelace and Turing 44)').",
+      "The in-text form is generated to match: APA parenthesizes author and year ('(Lovelace & Turing, 2026)'), MLA cites with page numbers ('(Lovelace and Turing 44)').",
     ],
     example:
-      "Two authors on a journal article in APA 7: 'Lovelace, A., & Turing, A. M. (2025). Designing the analytical engine. The Babbage Review, 12(3), 44–61.' — cited in-text as (Lovelace & Turing, 2025). Switch to MLA 9 and the same fields produce the full-name, quoted-title version.",
+      "Two authors on a journal article in APA 7: 'Lovelace, A., & Turing, A. M. (2026). Designing the analytical engine. The Babbage Review, 12(3), 44–61.' — cited in-text as (Lovelace & Turing, 2026). Switch to MLA 9 and the same fields produce the full-name, quoted-title version.",
     faqs: [
       {
         q: "Which style do I need?",
@@ -4845,11 +4845,12 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
   },
   "ai-token-cost-calculator": {
     howItWorks: [
-      "Multiplies your average input and output tokens per request by the model's per-1M-token rates and scales by daily request volume.",
+      "Multiplies your average input and output tokens per request by the model's per-1M-token rates and scales by daily request volume (30 days per month).",
+      "Includes standard non-cached, non-batch published rates for current OpenAI, Anthropic, and Google models as of December 2026.",
     ],
-    example: "1,000 requests/day with 2,000 input and 600 output tokens on GPT-4o mini costs about $19.80/month.",
+    example: "1,000 requests/day with 2,000 input and 600 output tokens on GPT-5 mini ($0.25 / $2.00 per 1M) costs $0.0017 per request, $1.70/day, or $51.00/month.",
     faqs: [
-      { q: "Are these official prices?", a: "They reflect standard published list rates; check your provider for current pricing." },
+      { q: "Are these official prices?", a: "They reflect published standard API list rates as of December 2026. Gemini 3.8 Flash uses its standard Jan 2027 rate ($1.50 / $7.50 per 1M). Check your provider for prompt-caching, batch (typically 50% off), and long-context pricing." },
     ],
   },
   "sql-formatter": {

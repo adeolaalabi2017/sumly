@@ -1,0 +1,37 @@
+# Sumly
+
+> Free, browser-based calculators, converters, and file utilities across 16 domains. Every calculation runs locally in your browser — no sign-up, no server uploads of your inputs, and worked examples shown alongside every tool.
+
+- Site: https://sumly.cc/
+- Sitemap: https://sumly.cc/sitemap.xml
+- About: https://sumly.cc/about
+- Contact: https://sumly.cc/contact (contact@sumly.cc)
+- Privacy: https://sumly.cc/privacy
+- Terms: https://sumly.cc/terms
+
+## Key Pages & Categories
+
+- [Finance & Accounting](https://sumly.cc/finance): Loans, compound interest, 2027 U.S. federal income tax (IRS Rev. Proc. 2026-35), VAT/sales tax, profit & loss, break-even, and runway calculators.
+- [Marketing & Growth](https://sumly.cc/marketing): ROI, funnels, conversion rates, CAC, LTV, and retention tools.
+- [Advertising & Media Buying](https://sumly.cc/advertising): CPC, CPM, CTR, ROAS, and ad budget planners.
+- [Business & E-commerce](https://sumly.cc/business): Margins, markups, pricing, break-even, and operations math.
+- [SEO & Website Management](https://sumly.cc/seo): Meta tags, schema markup, sitemaps, slugs, and crawl helpers.
+- [Content & Writing](https://sumly.cc/content): Word counts, readability, headlines, and text cleanup.
+- [Design & Creative](https://sumly.cc/design): Image sizing, color tools, aspect ratios, and format helpers.
+- [Data & Analytics](https://sumly.cc/data): Percentages, averages, conversions, and CSV/JSON wrangling.
+- [Developer & Technology](https://sumly.cc/developer): Formatters, encoders, regex, CIDR subnets, SQL formatter, and AI token cost calculator.
+- [Productivity & Project Management](https://sumly.cc/productivity): Timers, deadlines, working days, and project cost estimates.
+- [Education & Research](https://sumly.cc/education): Weighted grade, GPA, final exam target, and APA 7 / MLA 9 citation formatter.
+- [Everyday Utilities](https://sumly.cc/everyday): Ages, dates, units, temperatures, and everyday conversions.
+- [Health & Body](https://sumly.cc/health): BMI, daily calories, macros, body fat percentage, target heart rate, hydration, pregnancy due date, and ovulation estimates.
+- [Math](https://sumly.cc/math): Ratios, fractions, percentages, equations, primes, and geometry with step-by-step working.
+- [Files & Documents](https://sumly.cc/files): Client-side PDF, Word, Excel, image, CSV, and ZIP converters and mergers.
+- [Construction & DIY](https://sumly.cc/construction): Paint, wallpaper, tile, flooring, concrete, roofing, and gravel/mulch quantity estimators in metric or imperial.
+
+## Highlighted Tools
+
+- [Income Tax Calculator](https://sumly.cc/finance/income-tax-calculator): Step-by-step 2027 U.S. federal brackets (IRS Rev. Proc. 2026-35) plus state tax and take-home pay.
+- [Loan & Mortgage Calculator](https://sumly.cc/finance/loan-mortgage-calculator): Monthly payment, amortization, and extra-payment savings.
+- [Ratio Calculator](https://sumly.cc/math/ratio-calculator): Simplify, scale, and solve ratios step by step.
+- [AI Token & API Cost Calculator](https://sumly.cc/developer/ai-token-cost-calculator): Estimate per-request, daily, and monthly LLM API spend using current published rates.
+- [Citation Formatter](https://sumly.cc/education/citation-formatter): Format APA 7 and MLA 9 citations and in-text references locally.

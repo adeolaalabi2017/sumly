@@ -277,7 +277,7 @@ export function CitationFormatter() {
   const [title, setTitle] = React.useState("Designing the Analytical Engine");
   const [container, setContainer] = React.useState("The Babbage Review");
   const [publisher, setPublisher] = React.useState("");
-  const [year, setYear] = React.useState("2025");
+  const [year, setYear] = React.useState("2026");
   const [volume, setVolume] = React.useState("12");
   const [issue, setIssue] = React.useState("3");
   const [pages, setPages] = React.useState("44-61");
@@ -440,7 +440,7 @@ export function CitationFormatter() {
                 <Input id="education-6" value={pages} onChange={(e) => setPages(e.target.value)} placeholder="44-61" className="tnum" />
               </div>
             )}
-            <NumberField label="Year" value={year} onChange={setYear} placeholder="2025" />
+            <NumberField label="Year" value={year} onChange={setYear} placeholder="2026" />
           </FieldGrid>
           {sourceType !== "book" && (
             <FieldGrid>

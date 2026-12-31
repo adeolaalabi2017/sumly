@@ -16,8 +16,8 @@
     "date": "2026-11-20"
   },
   "income-tax-calculator": {
-    "hash": "61cd99805422",
-    "date": "2026-11-20"
+    "hash": "4158c3eee42b",
+    "date": "2026-12-31"
   },
   "vat-calculator": {
     "hash": "ce1b97cde080",
@@ -304,8 +304,8 @@
     "date": "2026-11-20"
   },
   "citation-formatter": {
-    "hash": "23db1533de81",
-    "date": "2026-11-20"
+    "hash": "acf7ccaf5fde",
+    "date": "2026-12-31"
   },
   "age-calculator": {
     "hash": "ccdeb21c42a6",
@@ -860,8 +860,8 @@
     "date": "2026-12-01"
   },
   "ai-token-cost-calculator": {
-    "hash": "c60892af8af0",
-    "date": "2026-12-01"
+    "hash": "ec5d5e0a2ad4",
+    "date": "2026-12-31"
   },
   "sql-formatter": {
     "hash": "95e1a131e482",

@@ -14,6 +14,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import type { Domain, Tool } from "@/lib/registry/types";
 import { LIVE_DOMAINS, PLANNED_TOOLS, categoriesByDomain, domainBySlug, toolsByDomain } from "@/lib/registry";
+import { DOMAIN_GUIDES } from "@/lib/registry/domain-guides";
 import { ToolCard } from "@/components/site/tool-card";
 import { AdSlot } from "@/components/site/ad-slot";
 
@@ -40,6 +41,7 @@ export function DomainHub({
     .map((name) => ({ name, tools: tools.filter((t) => t.category === name && !t.popular) }))
     .filter((g) => g.tools.length > 0);
   const planned = PLANNED_TOOLS.filter((p) => p.domain === domain.slug);
+  const guide = DOMAIN_GUIDES[domain.slug];
 
   return (
     <article className="mx-auto max-w-7xl px-4 pb-14 pt-3 sm:px-6">
@@ -116,6 +118,39 @@ export function DomainHub({
 
           {tools.length === 0 && (
             <p className="mt-10 text-xl">Nothing in {domain.shortName} matches that. Try a broader word, or press ⌘K to search every tool.</p>
+          )}
+
+          {guide && (
+            <section
+              className="mt-14 max-w-4xl rounded-xl border border-border bg-card p-6 sm:p-8"
+              aria-labelledby="domain-guide-heading"
+            >
+              <h2 id="domain-guide-heading" className="text-display-sm">
+                {guide.title}
+              </h2>
+              <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+                {guide.intro}
+              </p>
+              <div className="mt-6 space-y-6">
+                {guide.sections.map((section) => (
+                  <div key={section.heading}>
+                    <h3 className="text-lg font-semibold text-foreground">
+                      {section.heading}
+                    </h3>
+                    <div className="mt-2 space-y-3 text-base leading-relaxed text-muted-foreground">
+                      {section.body.map((paragraph, i) => (
+                        <p key={i}>{paragraph}</p>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+              {guide.disclaimer && (
+                <p className="mt-6 border-t border-border pt-4 text-sm text-muted-foreground">
+                  {guide.disclaimer}
+                </p>
+              )}
+            </section>
           )}
 
           {/* Below the whole tool grid, never between tool cards or above them. */}

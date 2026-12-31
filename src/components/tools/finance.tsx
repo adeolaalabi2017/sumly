@@ -321,23 +321,24 @@ export function CompoundInterestCalculator() {
 /* 4. Income tax calculator                                            */
 /* ================================================================== */
 
-const BRACKETS_2025 = {
+const BRACKETS_2027 = {
+  // IRS Rev. Proc. 2026-35 (tax year 2027 inflation adjustments)
   single: [
-    { upto: 11925, rate: 0.1 },
-    { upto: 48475, rate: 0.12 },
-    { upto: 103350, rate: 0.22 },
-    { upto: 197300, rate: 0.24 },
-    { upto: 250525, rate: 0.32 },
-    { upto: 626350, rate: 0.35 },
+    { upto: 12800, rate: 0.1 },
+    { upto: 52025, rate: 0.12 },
+    { upto: 109125, rate: 0.22 },
+    { upto: 208325, rate: 0.24 },
+    { upto: 264550, rate: 0.32 },
+    { upto: 661375, rate: 0.35 },
     { upto: Infinity, rate: 0.37 },
   ],
   married: [
-    { upto: 23850, rate: 0.1 },
-    { upto: 96950, rate: 0.12 },
-    { upto: 206700, rate: 0.22 },
-    { upto: 394600, rate: 0.24 },
-    { upto: 501050, rate: 0.32 },
-    { upto: 751600, rate: 0.35 },
+    { upto: 25600, rate: 0.1 },
+    { upto: 104050, rate: 0.12 },
+    { upto: 218250, rate: 0.22 },
+    { upto: 416650, rate: 0.24 },
+    { upto: 529100, rate: 0.32 },
+    { upto: 793650, rate: 0.35 },
     { upto: Infinity, rate: 0.37 },
   ],
 } as const;
@@ -345,16 +346,16 @@ const BRACKETS_2025 = {
 export function IncomeTaxCalculator() {
   const [income, setIncome] = React.useState("85,000");
   const [status, setStatus] = React.useState("single");
-  const [deduction, setDeduction] = React.useState("15,000");
+  const [deduction, setDeduction] = React.useState("16,600");
   const [stateRate, setStateRate] = React.useState("5");
 
   const updateStatus = (s: string) => {
     setStatus(s);
-    setDeduction(s === "married" ? "30,000" : "15,000");
+    setDeduction(s === "married" ? "33,200" : "16,600");
   };
 
   const gross = num(income);
-  const brackets = status === "married" ? BRACKETS_2025.married : BRACKETS_2025.single;
+  const brackets = status === "married" ? BRACKETS_2027.married : BRACKETS_2027.single;
   const taxable = Math.max(0, gross - num(deduction));
   const stateTax = gross * (num(stateRate) / 100);
 
@@ -414,7 +415,7 @@ export function IncomeTaxCalculator() {
           </div>
           <MiniTable head={["Bracket", "Rate", "Tax"]} rows={rows} />
           <Verdict tone="neutral">
-            Illustrative only — 2025 U.S. federal brackets and standard deductions, no credits or dependants. Not tax advice.
+            Illustrative only — 2027 U.S. federal brackets and standard deductions (IRS Rev. Proc. 2026-35), no credits or dependants. Not tax advice.
           </Verdict>
         </div>
       }

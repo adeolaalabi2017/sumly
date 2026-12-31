@@ -21,21 +21,24 @@ import { ToolShareBar } from "@/components/site/tool-share-bar";
 /* ================================================================== */
 
 const LLM_PRICING: Record<string, { label: string; inPer1M: number; outPer1M: number }> = {
-  "gpt-4o": { label: "GPT-4o ($2.50 / $10 per 1M)", inPer1M: 2.5, outPer1M: 10 },
-  "gpt-4o-mini": { label: "GPT-4o mini ($0.15 / $0.60 per 1M)", inPer1M: 0.15, outPer1M: 0.6 },
-  "claude-sonnet": { label: "Claude Sonnet ($3.00 / $15 per 1M)", inPer1M: 3, outPer1M: 15 },
-  "gemini-flash": { label: "Gemini Flash ($0.10 / $0.40 per 1M)", inPer1M: 0.1, outPer1M: 0.4 },
+  "gpt-5": { label: "GPT-5 ($1.25 / $10.00 per 1M)", inPer1M: 1.25, outPer1M: 10 },
+  "gpt-5-mini": { label: "GPT-5 mini ($0.25 / $2.00 per 1M)", inPer1M: 0.25, outPer1M: 2 },
+  "claude-sonnet-5.6": { label: "Claude Sonnet 5.6 ($2.00 / $10.00 per 1M)", inPer1M: 2, outPer1M: 10 },
+  "claude-opus-5.6": { label: "Claude Opus 5.6 ($4.00 / $20.00 per 1M)", inPer1M: 4, outPer1M: 20 },
+  "claude-haiku-5.5": { label: "Claude Haiku 5.5 ($0.10 / $0.50 per 1M, <100k)", inPer1M: 0.1, outPer1M: 0.5 },
+  "gemini-3.8-flash": { label: "Gemini 3.8 Flash ($1.50 / $7.50 per 1M, std Jan 2027)", inPer1M: 1.5, outPer1M: 7.5 },
+  "gemini-3.1-pro": { label: "Gemini 3.1 Pro ($2.00 / $12.00 per 1M, ≤200k)", inPer1M: 2, outPer1M: 12 },
 };
 
 export function AiTokenCostCalculator() {
   const [params, setParams] = useToolState({
-    model: "gpt-4o-mini",
+    model: "gpt-5-mini",
     inputTokens: "2000",
     outputTokens: "600",
     requestsPerDay: "1000",
   });
 
-  const spec = LLM_PRICING[params.model] ?? LLM_PRICING["gpt-4o-mini"];
+  const spec = LLM_PRICING[params.model] ?? LLM_PRICING["gpt-5-mini"];
   const inTok = Math.max(0, num(params.inputTokens));
   const outTok = Math.max(0, num(params.outputTokens));
   const reqs = Math.max(0, num(params.requestsPerDay));

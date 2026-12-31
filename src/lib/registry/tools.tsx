@@ -58,7 +58,7 @@ export const TOOLS: Tool[] = [
     category: "Taxes",
     tagline: "Estimate federal and state income tax, marginal bracket and take-home pay.",
     description:
-      "Work through 2025 U.S. federal brackets step by step, add state tax, and see your effective rate and monthly take-home.",
+      "Work through 2027 U.S. federal brackets (IRS Rev. Proc. 2026-35) step by step, add state tax, and see your effective rate and monthly take-home.",
     tags: ["income tax", "tax brackets", "take-home pay", "federal tax", "salary"],
   },
   {
